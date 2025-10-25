@@ -1,0 +1,27 @@
+{
+    "name": "egnoe/demoweb",
+    "authors": [
+        {
+            "name": "Egnoel",
+            "email": "70013986+Egnoel@users.noreply.github.com"
+        }
+    ],
+    "require": {
+        "illuminate/collections": "^12.35"
+    },
+  "autoload": {
+    "psr-4": {
+      "Core\\": "Core/",
+      "Http\\": "Http/",
+      "Tests\\": "Tests/"
+    }
+  },
+    "require-dev": {
+        "pestphp/pest": "^4.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
